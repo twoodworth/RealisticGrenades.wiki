@@ -20,7 +20,9 @@ In the default config where the settings for a frag grenade are listed, `frag_gr
 
 ### Name
 Name is the name that will be displayed by the grenade.
-For example, `name: "&eFrag Grenade"` will be displayed ![like this](https://imgur.com/a/AcuWUnM).
+For example, `name: "&eFrag Grenade"` will be displayed as:
+
+![](https://i.imgur.com/osSFfX5.png)
 
 Name
 Lore
