@@ -23,4 +23,4 @@ The exact number of particles that a smoke bomb spawns per second equals:
 
 The third item in the config section is `grenades`. This item lists out all of the grenades currently enabled, along with the specific settings of each grenade. All grenades are fully configurable and can be completely removed if desired. Additionally, there is no limit to how many new grenades can be created.
 
-Visit the grade creation page to learn what each grenade setting means and how to create/modify grenades.
+Visit the [grenade creation](https://github.com/twoodworth/RealisticGrenades/wiki/Grenade-Creation) page to learn what each grenade setting means and how to create/modify grenades.
