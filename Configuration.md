@@ -16,7 +16,7 @@ Increase this setting to make smoke clouds thicker. Decrease this setting to imp
 
 The exact number of particles that a smoke bomb spawns per second equals:
 
-         (0.1) (`smoke-thickness`) (`smoke-radius` * 2) ^ 3 
+         (0.8) (`smoke-thickness`) (`smoke-radius`) ^ 3 
 
 
 # Grenades
