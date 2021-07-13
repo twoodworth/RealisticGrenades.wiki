@@ -125,15 +125,15 @@ Can be set to true/false. Whether or not the grenade will beep as it ticks close
 
 The recipe used to craft the grenade.
 
-## Is Shaped
+### Is Shaped
 
 Can be set to true/false. If shaped, the ingredients must be placed in specific locations on the crafting table. Otherwise, they can be placed anywhere
 
-## Amount
+### Amount
 
 Can be set to an integer equal to or greater than 1. The number of grenades that the recipe crafts.
 
-## 1A, 1B, ... , 3B, 3C
+### 1A, 1B, ... , 3B, 3C
 
 Each value represents a position on the crafting table:
 
