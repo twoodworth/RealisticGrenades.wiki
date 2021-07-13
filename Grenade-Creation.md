@@ -139,4 +139,6 @@ Each value represents a position on the crafting table:
 
 ![](https://i.imgur.com/yHVTZMw.png)
 
-For each position, add the ingredient which corresponds with it. If you want a position to remain empty, remove that position from the list.
+For each position, add the name of the ingredient which corresponds with it. If you want a position to remain empty, remove that position from the list.
+
+The list of all item names can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
