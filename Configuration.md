@@ -1,6 +1,6 @@
 Use this page to help you edit the RealisticGrenades config file.
 
-# Calculations per Second
+# Calculations per Tick
 
 The first item in the config section is `calculations-per-tick`.
 This determines how many times, per tick (a tick is 1/20th of a second), the server will make calculations for each grenade. By default, this value is set to 20, but it can be changed to any whole number greater than 0.
